@@ -1,0 +1,28 @@
+python3: can't open file '/home/urvesh/docker-tutorials/docker-application/backend/app.js': [Errno 2] No such file or directory
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 121-147-918
+127.0.0.1 - - [16/Jul/2025 19:22:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:22:18] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:22:41] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:22:41] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:22:46] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:24:37] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:24:37] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:25:42] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:25:42] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:27:34] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:27:34] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:30:12] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [16/Jul/2025 19:30:12] "GET /api HTTP/1.1" 200 -
+ * Detected change in '/home/urvesh/docker-tutorials/docker-application/backend/app.py', reloading
+ * Restarting with stat
+  File "/home/urvesh/docker-tutorials/docker-application/backend/app.py", line 19
+    app.run(port=8000,host='0.0.0.0' debug=True)
+                           ^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

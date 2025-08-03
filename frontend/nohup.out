@@ -1,0 +1,4 @@
+  File "/home/urvesh/docker-tutorials/docker-application/frontend/app.js", line 1
+    var express = require('express');
+        ^^^^^^^
+SyntaxError: invalid syntax
